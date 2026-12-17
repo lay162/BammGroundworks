@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BammNfcShare" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/swm_accent</item>
+        <item name="colorPrimaryVariant">@color/swm_black</item>
+        <item name="colorOnPrimary">@color/swm_black</item>
+        <item name="android:statusBarColor">@color/swm_black</item>
+        <item name="android:navigationBarColor">@color/swm_black</item>
+        <item name="android:windowBackground">@color/swm_black</item>
+        <item name="android:textColorPrimary">@color/swm_text</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BAMM NFC Share</string>
+    <string name="hce_service_desc">Bamm Groundworks business card</string>
+    <string name="hce_aid_desc">Bamm digital business card</string>
+    <string name="card_url">/BusinessCard/</string>
+    <string name="channel_name">Bamm card received</string>
+    <string name="channel_desc">Shown when another phone taps you the BAMM business card</string>
+</resources>
