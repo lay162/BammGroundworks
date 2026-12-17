@@ -5,8 +5,10 @@ import App from './App.jsx'
 
 // GitHub Pages directory paths need a trailing slash to load that folder's index.html.
 // If someone hits /BusinessCard (no slash), we redirect before React mounts.
-if (window.location.pathname === '/BusinessCard') {
-  window.location.replace('/BusinessCard/')
+if (/\/BusinessCard$/.test(window.location.pathname)) {
+  window.location.replace(
+    window.location.pathname + '/' + window.location.search + window.location.hash,
+  )
 }
 
 class RootErrorBoundary extends Component {

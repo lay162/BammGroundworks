@@ -43,11 +43,11 @@
     jobTitle: '',
     email: '',
     phone: '',
-    website: '/',
+    website: '../',
     tagline:
       'Groundworks across the Cotswolds — Gloucestershire, Winchcombe, Greet, Evesham and the villages around them.',
     note: 'Driveways, fencing, patios, landscaping, drainage, foundations.',
-    cardUrl: '/BusinessCard/',
+    cardUrl: './',
   };
 
   function getUserId() {
@@ -177,9 +177,7 @@
   function buildCardUrl(cardData) {
     var base =
       (cardData && cardData.cardUrl) ||
-      (global.location && global.location.origin
-        ? global.location.origin + '/BusinessCard/'
-        : DEFAULT_CARD.cardUrl);
+      (global.location ? new URL('./', global.location.href).href : DEFAULT_CARD.cardUrl);
     try {
       var url = new URL(base, global.location.href);
       url.hash = '';

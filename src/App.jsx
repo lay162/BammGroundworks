@@ -658,8 +658,10 @@ const App = () => {
   useEffect(() => {
     // GitHub Pages directory paths need a trailing slash to load that folder's index.html.
     // If someone visits /BusinessCard (no slash), redirect so they get /BusinessCard/.
-    if (window.location.pathname === '/BusinessCard') {
-      window.location.replace('/BusinessCard/');
+    if (/\/BusinessCard$/.test(window.location.pathname)) {
+      window.location.replace(
+        `${window.location.pathname}/${window.location.search}${window.location.hash}`,
+      );
     }
   }, []);
 
@@ -1974,7 +1976,7 @@ const App = () => {
             <div className="w-full max-w-4xl flex flex-col md:flex-row justify-between items-center gap-4 text-[8px] font-black tracking-[0.3em] text-zinc-700">
               <p className="uppercase">© {new Date().getFullYear()} BAMM GROUNDWORKS. ALL RIGHTS RESERVED.</p>
               <div className="flex gap-8">
-                <a href="/BusinessCard/" className="uppercase transition-colors hover:text-white">
+                <a href="./BusinessCard/" className="uppercase transition-colors hover:text-white">
                   Business card
                 </a>
                 <button
